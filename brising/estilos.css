@@ -126,3 +126,8 @@ footer nav a:hover{color:var(--crema)}
 .cli span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cobre)}
 .cli h3{margin:4px 0 8px;font-size:1.25rem}
 .cli p{color:var(--crema-2);margin:0;font-size:.98rem}
+
+/* factura electrónica ARCA como módulo opcional (01/12/2026) */
+.des-arca{display:flex;gap:8px;align-items:center;margin:-8px 0 18px;padding:8px 12px;border:1px dashed rgba(207,127,63,.45);border-radius:12px;font-size:.86rem;color:var(--crema-2)}
+.des-arca b{color:var(--cobre);font-weight:600}
+.des--modulo{border-color:rgba(207,127,63,.55);background:linear-gradient(180deg,#2a1f17,#17181c)}
