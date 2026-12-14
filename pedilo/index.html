@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedilo · Tu carta online y los pedidos por WhatsApp</title>
+<meta name="description" content="Tu carta online con link y QR. Tus clientes eligen, arman el pedido y te llega listo a tu WhatsApp. Retiro y envío, horarios y pedido mínimo. Sin comisiones por pedido.">
+<meta name="theme-color" content="#c2410c">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pedilo · Tu carta online y los pedidos por WhatsApp">
+<meta property="og:description" content="Tus clientes eligen en tu carta online y el pedido te llega listo a tu WhatsApp. Sin comisiones por pedido. Probalo gratis 15 días.">
+<meta property="og:url" content="https://pedilo.pages.dev/">
+<meta property="og:image" content="https://pedilo.pages.dev/compartir.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--c1:#9a3412;--c2:#ea580c;--c3:#16a34a;--suave:#fff1e6;--linea:#f3d9c4;--tinta:#2a1a12;--gris:#6b5446;--fondo:#fff8f2;--blanco:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.55;font-size:17px;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+.ancho{max-width:1120px;margin:0 auto;padding:0 18px}
+.cab{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--linea)}
+.cab .ancho{display:flex;align-items:center;gap:10px;min-height:60px}
+.cab img{width:34px;height:34px;border-radius:9px}
+.cab b{font-size:1.08rem;color:var(--c1);flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:52px;padding:0 22px;border-radius:14px;font-weight:800;font-size:1.02rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .12s,box-shadow .12s;text-align:center}
+.btn:active{transform:translateY(1px)}
+.btn--ok{background:var(--c3);color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.btn--borde{background:var(--blanco);color:var(--c1);border-color:var(--c1)}
+.btn--chico{min-height:40px;padding:0 14px;font-size:.92rem;border-radius:11px}
+.hero{background:linear-gradient(160deg,var(--c1) 0%,var(--c2) 100%);color:#fff;overflow:hidden}
+.hero .ancho{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding-top:44px;padding-bottom:0}
+.hero__txt{padding-bottom:44px}
+.hero__logo{max-width:300px;max-height:150px;width:auto;height:auto;margin:0 0 18px;background:transparent;border-radius:14px;padding:0}
+.hero__marca{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-size:1.6rem;font-weight:800}
+.hero__marca img{width:64px;height:64px;border-radius:16px;background:#fff}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.12;margin:0 0 14px;letter-spacing:-.02em}
+.hero p{font-size:1.12rem;margin:0 0 24px;color:rgba(255,255,255,.9);max-width:34em}
+.hero__btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn--borde{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.7)}
+.hero__nota{margin-top:14px;font-size:.93rem;color:rgba(255,255,255,.82)}
+.hero__tel{align-self:end;display:flex;justify-content:center}
+.tel{width:min(300px,78vw);border-radius:36px;padding:10px;background:#0b1220;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.tel img{border-radius:28px;width:100%;height:auto}
+.hero__tel .tel{border-bottom-left-radius:0;border-bottom-right-radius:0;padding-bottom:0;margin-bottom:-2px}
+.hero__tel .tel img{border-bottom-left-radius:0;border-bottom-right-radius:0;max-height:520px;object-fit:cover;object-position:top}
+section{padding:56px 0}
+section.alt{background:var(--blanco)}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.2;margin:0 0 10px;color:var(--c1);letter-spacing:-.01em}
+.lead{color:var(--gris);font-size:1.08rem;margin:0 0 26px;max-width:46em}
+.problema{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.problema li{background:var(--blanco);border:1px solid var(--linea);border-left:5px solid #e0624f;border-radius:14px;padding:16px 18px}
+.pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;counter-reset:p}
+.pasos li{counter-increment:p;background:var(--suave);border:1px solid var(--linea);border-radius:16px;padding:52px 18px 18px;position:relative}
+.pasos li::before{content:counter(p);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--c2);color:#fff;font-weight:800;display:grid;place-items:center}
+.pasos strong{color:var(--c1)}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.g{margin:0;text-align:center}
+.g .tel{width:100%;max-width:260px;margin:0 auto}
+.g .hoja{background:#fff;border-radius:10px;box-shadow:0 14px 40px rgba(11,37,69,.18);overflow:hidden;border:1px solid var(--linea)}
+.g figcaption{margin-top:12px;font-weight:700;color:var(--c1)}
+.funcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.f{background:var(--blanco);border:1px solid var(--linea);border-radius:16px;padding:18px}
+.f h3{margin:0 0 6px;font-size:1.05rem;color:var(--c1)}
+.f p{margin:0;color:var(--gris);font-size:.98rem}
+.ventajas{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.ventajas li{padding:14px 16px 14px 48px;position:relative;background:var(--suave);border-radius:14px}
+.ventajas li::before{content:"✓";position:absolute;left:16px;top:13px;width:22px;height:22px;border-radius:50%;background:var(--c3);color:#fff;font-weight:900;font-size:.85rem;display:grid;place-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--blanco);border:1.5px solid var(--linea);border-radius:999px;padding:9px 16px;font-weight:600}
+details{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;color:var(--c1);list-style:none;position:relative;padding-right:46px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:1.5rem;color:var(--c2);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 18px 16px;color:var(--gris)}
+.final{background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:rgba(255,255,255,.88);margin:0 auto 24px;max-width:36em}
+.final .hero__btns{justify-content:center}
+.final .btn--borde{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.7)}
+footer{padding:26px 0 34px;text-align:center;font-size:.86rem;color:var(--gris)}
+.flotante{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.flotante svg{width:30px;height:30px;fill:#fff}
+@media (max-width:860px){
+  .hero .ancho{grid-template-columns:1fr;padding-top:30px}
+  .hero__txt{padding-bottom:6px}
+  .galeria{grid-template-columns:1fr;max-width:340px;margin:0 auto}
+  .hero__btns .btn{flex:1 1 100%}
+  section{padding:44px 0}
+}
+.precio{background:var(--blanco);border:2px solid var(--c2);border-radius:20px;padding:26px;max-width:520px;text-align:center;margin:0 auto}.precio .n{font-size:2.6rem;font-weight:900;color:var(--c1);line-height:1.1}.precio .n small{font-size:1.1rem;font-weight:700;color:var(--gris)}.precio ul{list-style:none;padding:0;margin:16px 0 20px;text-align:left}.precio li{padding:6px 0 6px 30px;position:relative}.precio li::before{content:"✓";position:absolute;left:4px;color:var(--c3);font-weight:900}.msj{background:#e7ffdb;border-radius:12px;padding:12px 14px;font-size:.95rem;max-width:360px;box-shadow:0 2px 8px rgba(0,0,0,.08);white-space:pre-line}
+</style>
+</head>
+<body>
+<header class="cab"><div class="ancho"><img src="icon-192.png" alt="" width="34" height="34"><b>Pedilo</b><a class="btn btn--ok btn--chico" href="https://pedilo.frcreaciones2.workers.dev/panel?p=PEDIL">Probalo gratis</a></div></header>
+
+<div class="hero"><div class="ancho">
+  <div class="hero__txt">
+    <div class="hero__marca"><img src="icon-512.png" alt="" width="64" height="64"><span>Pedilo</span></div>
+    <h1>Tu carta online: el pedido te llega listo a tu WhatsApp</h1>
+    <p>Pasás un link o un QR, tus clientes eligen de tu carta con fotos y precios, y te llega el pedido escrito, con el total, la dirección y cómo paga. Sin comisiones por pedido.</p>
+    <div class="hero__btns">
+      <a class="btn btn--ok" href="https://pedilo.frcreaciones2.workers.dev/panel?p=PEDIL">📲 Probalo gratis 15 días</a>
+      <a class="btn btn--borde" href="Pedilo-Presentacion.pdf" download>📄 Bajar la presentación</a>
+    </div>
+    <div class="hero__nota">Funciona en Android, iPhone y computadora. Lo manejás desde el celular, sin instalar nada de la tienda.</div>
+  </div>
+  <div class="hero__tel"><div class="tel"><img src="captura-1.jpg" alt="La carta online del comercio" width="780" height="1688"></div></div>
+</div></div>
+
+<section class="alt"><div class="ancho">
+  <h2>El problema</h2>
+  <p class="lead">Tomar pedidos por WhatsApp a mano lleva tiempo y se presta a errores.</p>
+  <ul class="problema"><li>Mandás la lista de precios en una foto que queda vieja enseguida.</li><li>El cliente pregunta qué hay, cuánto sale y si llegás hasta su casa.</li><li>Los pedidos llegan desordenados, en varios mensajes, y hay que pasarlos en limpio.</li><li>Te olvidás el envío, el vuelto o el comentario («sin cebolla»).</li><li>Las apps de delivery se quedan con cerca del 30 % de cada pedido.</li><li>A la hora pico no das abasto con el chat.</li></ul>
+</div></section>
+
+<section><div class="ancho">
+  <h2>Cómo funciona</h2>
+  <p class="lead">Pedilo arma tu carta online. Tus clientes piden desde el celular y el pedido te llega a tu WhatsApp de siempre, normal o Business.</p>
+  <ol class="pasos"><li><strong>Creás tu carta</strong> con el nombre de tu comercio y tu WhatsApp.</li><li><strong>Cargás tus productos</strong> con foto, precio y categoría. Lo que se termina lo marcás agotado.</li><li><strong>Ponés tus horarios y el envío:</strong> retiro, zonas o distancia, y pedido mínimo.</li><li><strong>Compartís el link o el QR</strong> por WhatsApp, Instagram o en un cartel del mostrador.</li><li><strong>Te llega el pedido</strong> a tu WhatsApp con todo escrito, y lo ves en Pedilo con aviso.</li></ol>
+</div></section>
+
+<section class="alt"><div class="ancho">
+  <h2>Así se ve</h2>
+  <p class="lead">Capturas reales (con datos de ejemplo).</p>
+  <div class="galeria"><figure class="g g--tel"><div class="tel"><img src="captura-1.jpg" alt="Carta" loading="lazy"></div><figcaption>Tu carta con fotos, precios y categorías</figcaption></figure><figure class="g g--tel"><div class="tel"><img src="captura-2.jpg" alt="Pedido" loading="lazy"></div><figcaption>El cliente arma su pedido en un minuto</figcaption></figure><figure class="g g--tel"><div class="tel"><img src="captura-3.jpg" alt="Pedidos" loading="lazy"></div><figcaption>Vos ves cada pedido, con aviso</figcaption></figure></div>
+</div></section>
+
+<section><div class="ancho">
+  <h2>Así te llega a tu WhatsApp</h2>
+  <p class="lead">El cliente toca «Enviar pedido» y se abre su WhatsApp con el pedido escrito para vos:</p>
+  <div class="msj">🛒 <b>Pedido N.º 12 – Rotisería Don Juan</b>
+2 × Empanada de carne — $3.000
+1 × Milanesa con papas — $9.500
+Envío (1,4 km): $1.500
+<b>Total: $14.000</b>
+👤 María · 221 555-9999
+🛵 Envío a: Calle 10 n.º 456
+💵 Paga con: efectivo ($20.000)
+📝 Sin cebolla</div>
+</div></section>
+
+<section class="alt"><div class="ancho">
+  <h2>Qué hace Pedilo</h2>
+  <div class="funcs"><div class="f"><h3>Carta online</h3><p>Productos con foto, descripción, precio y categoría. Lo agotado no se muestra.</p></div><div class="f"><h3>Pedido por WhatsApp</h3><p>El pedido llega escrito y ordenado a tu número. Sin costo por mensaje.</p></div><div class="f"><h3>Retiro y envío</h3><p>Retiro en el local, envío por zonas o por distancia: el cliente marca su casa en el mapa y se calcula solo.</p></div><div class="f"><h3>Horarios</h3><p>Fuera de horario la carta dice «Cerrado, abrimos a las…» y no deja pedir.</p></div><div class="f"><h3>Pedido mínimo</h3><p>Si no llega al mínimo, la carta le avisa al cliente.</p></div><div class="f"><h3>Efectivo o transferencia</h3><p>El cliente dice con cuánto paga, para que tengas el vuelto listo, o elige transferencia.</p></div><div class="f"><h3>Tus pedidos</h3><p>Cada pedido con aviso y sonido, y sus estados: preparando, listo y entregado.</p></div><div class="f"><h3>Link, QR y cartel</h3><p>Tu link para compartir, el QR y un cartel listo para imprimir.</p></div><div class="f"><h3>Precios que no se tocan</h3><p>El cliente no puede cambiar los precios: el total siempre sale de tu carta.</p></div></div>
+</div></section>
+
+<section><div class="ancho">
+  <h2>Por qué conviene</h2>
+  <ul class="ventajas"><li><strong>Sin comisiones.</strong> Cada pedido es tuyo, entero.</li><li><strong>Menos chat.</strong> El cliente ya sabe qué hay y cuánto sale.</li><li><strong>Pedidos claros.</strong> Productos, total, dirección y pago en un solo mensaje.</li><li><strong>Tu WhatsApp de siempre.</strong> No cambiás de número ni de costumbre.</li><li><strong>Carta siempre al día.</strong> Cambiás un precio y ya está en la carta.</li><li><strong>Más ventas a la hora pico.</strong> Los pedidos entran solos mientras atendés.</li></ul>
+</div></section>
+
+<section class="alt"><div class="ancho">
+  <h2>Para quién es</h2>
+  <ul class="chips"><li>Rotiserías y casas de comidas</li><li>Pizzerías y empanadas</li><li>Hamburgueserías</li><li>Heladerías</li><li>Panaderías</li><li>Almacenes y despensas</li><li>Viandas</li><li>Cualquier comercio que toma pedidos por WhatsApp</li></ul>
+</div></section>
+
+<section><div class="ancho">
+  <h2>Precio</h2>
+  <div class="precio"><div class="n">$9.000 <small>por mes</small></div><ul><li>Carta online con link y QR</li><li>Pedidos ilimitados, sin comisiones</li><li>Retiro y envío por zonas o distancia</li><li>Panel de pedidos con aviso</li></ul><a class="btn btn--ok" href="https://pedilo.frcreaciones2.workers.dev/panel?p=PEDIL">📲 Probalo gratis 15 días</a></div>
+  <p class="lead" style="text-align:center;margin:18px auto 0">¿Usás <b>Al Toque</b> o <b>Pollería Gestión</b>? Los pedidos online ya vienen incluidos, con tu stock y tu caja.</p>
+</div></section>
+
+<section class="alt"><div class="ancho">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Necesito WhatsApp Business?</summary><p>No. Funciona con WhatsApp normal o Business, con tu número de siempre.</p></details><details><summary>¿Cobra comisión por pedido?</summary><p>No. Pagás el abono mensual y los pedidos son todos tuyos.</p></details><details><summary>¿El cliente tiene que instalar algo?</summary><p>No. Abre tu link o escanea el QR y pide desde el navegador del celular.</p></details><details><summary>¿Qué pasa si el cliente no toca «enviar» en WhatsApp?</summary><p>El mensaje no sale de su teléfono, pero el pedido igual queda en Pedilo para que lo veas.</p></details><details><summary>¿Puedo cobrar el envío según la distancia?</summary><p>Sí. Marcás tu local en el mapa y ponés precios por kilómetro: hasta 2 km, hasta 5 km, etc. Más lejos, la carta le ofrece retirar.</p></details><details><summary>¿Puedo cerrar la carta cuando no atiendo?</summary><p>Sí. Con los horarios se cierra sola, y también la podés pausar con un toque.</p></details><details><summary>¿Y si después quiero manejar stock y caja?</summary><p>Podés pasar a Al Toque o Pollería Gestión, que traen los pedidos online incluidos.</p></details>
+</div></section>
+
+<section class="final"><div class="ancho">
+  <h2>Probalo gratis 15 días</h2>
+  <p>Creá tu carta en un minuto, cargá tus productos y compartí el link. Si te sirve, lo seguís usando con todo cargado.</p>
+  <div class="hero__btns">
+    <a class="btn btn--ok" href="https://pedilo.frcreaciones2.workers.dev/panel?p=PEDIL">📲 Probalo gratis</a>
+    <a class="btn btn--borde" href="Pedilo-Presentacion.pdf" download>📄 Bajar la presentación</a>
+    <a class="btn btn--borde" href="https://wa.me/5492213506378?text=Hola,%20quiero%20saber%20más%20de%20Pedilo." target="_blank" rel="noopener">💬 Consultar por WhatsApp</a>
+  </div>
+</div></section>
+
+<footer><div class="ancho">Desarrollado por <a href="https://brising.pages.dev" style="color:inherit"><strong>Brising Desarrollos Tecnológicos</strong></a> · © Pedilo 2026 Gustavo Rey · Todos los derechos reservados</div></footer>
+<a class="flotante" href="https://wa.me/5492213506378?text=Hola,%20quiero%20saber%20más%20de%20Pedilo." target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+</body>
+</html>
